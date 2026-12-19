@@ -1,18 +1,20 @@
 # EnfermeroYa para Android
 
-Entrega v2026.12.16: acceso oficial con Google en Enfermero 0.1.11/código 12 y Paciente 0.1.7/código 8. Administración conserva exactamente su APK 0.1.9/código 10.
+Entrega v2026.12.19: Administración 0.1.10/11, Enfermero 0.1.12/13 y Paciente 0.1.8/9.
 
-## Descargas
+## Descargas latest
 
-- [Enf.Enf.YA! — Enfermero](https://github.com/julioaleiva/enfermeroya-apk/releases/download/v2026.12.16/enfermeroya-enfermero.apk)
-- [Pac.Enf.YA! — Paciente](https://github.com/julioaleiva/enfermeroya-apk/releases/download/v2026.12.16/enfermeroya-paciente.apk)
-- [Ad.Enf.YA! — Administración](https://github.com/julioaleiva/enfermeroya-apk/releases/download/v2026.12.16/enfermeroya-admin.apk)
-- [Notas de entrega](https://github.com/julioaleiva/enfermeroya-apk/releases/tag/v2026.12.16)
+- [Ad.Enf.YA!](https://github.com/julioaleiva/enfermeroya-apk/releases/latest/download/enfermeroya-admin.apk)
+- [Enf.Enf.YA!](https://github.com/julioaleiva/enfermeroya-apk/releases/latest/download/enfermeroya-enfermero.apk)
+- [Pac.Enf.YA!](https://github.com/julioaleiva/enfermeroya-apk/releases/latest/download/enfermeroya-paciente.apk)
+- [Release](https://github.com/julioaleiva/enfermeroya-apk/releases/latest)
 
-Google sirve para ingresar o registrarse. Correo y contraseña se conservan para cuentas existentes. Cada identidad tiene un único rol, validado por servidor; no cambian el legajo, la aprobación profesional ni las restricciones de deuda. Administración mantiene su acceso habitual.
+Se bloquean solicitudes de correo para el dominio exacto enfermeroya.test en las aplicaciones actualizadas. Usuarios de Admin incorpora restablecimiento de contraseñas de prueba con confirmación, autorización de servidor, auditoría y consulta ante respuesta incierta. Login con correo y Google conservados; no se cambia rol, estado ni historial.
 
-Google real verificado en web y emulador Android para ambos roles, persistencia tras cierre del proceso y salida aislada entre apps. Administración autenticada verificada. Tipos, 57 comprobaciones MVP y 127 tests aprobados. Teléfono físico pendiente; no se presume validación exhaustiva de teclado/orientación/texto ampliado web. Ver GUIA_PRUEBAS.md.
+El correo predeterminado de Supabase sigue limitado a destinatarios del equipo y cuota, por decisión expresa. No se cambió proveedor ni se habilitó el correo operativo. La protección cliente no bloquea endpoints directos ni versiones antiguas y no garantiza que desaparezcan advertencias de rebotes.
 
-Instalar como actualización sin desinstalar ni borrar datos. APK con JavaScript incluido, sin Metro; las funciones conectadas requieren Internet. Se conservan paquetes, nombres y firma histórica de pruebas Expo, no Google Play. Los archivos locales están en archivos/ (ignorados por Git) y se distribuyen mediante Releases. Metadatos en version.json y hashes en SHA256SUMS.txt. Releases anteriores conservadas.
+146 tests, tipos y 57 comprobaciones aprobados. Rechazos seguros en producción y revisión visual web; no se cambiaron contraseñas existentes ni se comprobó un restablecimiento positivo real. Las pruebas positivas de Edge son aisladas con SDK sustituido. Ver GUIA_PRUEBAS.md para prueba manual autorizada y diagnóstico. Teléfono físico pendiente.
 
-Código: https://github.com/julioaleiva/EnfermeroYa/commit/ed25421
+Actualizar sobre la app existente sin desinstalar ni borrar datos. Los APK de archivos/ están ignorados por Git y se distribuyen en Releases; incluyen JavaScript, sin Metro. Se conservan paquetes, nombres y firma histórica de pruebas Expo, no Google Play. Metadatos en version.json; SHA-256 en SHA256SUMS.txt. Releases anteriores conservadas.
+
+Código: https://github.com/julioaleiva/EnfermeroYa/commit/767cdab

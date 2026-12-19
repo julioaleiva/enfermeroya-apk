@@ -3,10 +3,10 @@
     "archivo": "apps-mobile/enfermeroya-admin.apk",
     "nombreAndroid": "Ad.Enf.YA!",
     "paquete": "com.enfermeroya.admin",
-    "version": "0.1.9",
-    "codigo": 10,
-    "bytes": 66183886,
-    "sha256": "cf017daee917a3b5e9ac2f44db2fe27a37798db02e05d793defda6296b903dbd",
+    "version": "0.1.10",
+    "codigo": 11,
+    "bytes": 66188510,
+    "sha256": "77637b7c670e6bd744403e4648d3259a9309d8ee72f6d2a8adfc7553aef9a810",
     "firma": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
     "javascriptIncluido": true,
     "entornoVerificado": true,
@@ -14,20 +14,20 @@
       "schema": 1,
       "app": "admin",
       "platform": "android",
-      "version": "0.1.9",
-      "build": "10",
-      "generatedAtUtc": "2026-11-30T18:58:47.892Z",
-      "id": "admin-android-mx3msy51-41eb6c"
+      "version": "0.1.10",
+      "build": "11",
+      "generatedAtUtc": "2026-12-19T12:41:25.278Z",
+      "id": "admin-android-mxueotnj-28856f"
     }
   },
   {
     "archivo": "apps-mobile/enfermeroya-enfermero.apk",
     "nombreAndroid": "Enf.Enf.YA!",
     "paquete": "com.enfermeroya.enfermero",
-    "version": "0.1.11",
-    "codigo": 12,
-    "bytes": 70524158,
-    "sha256": "f3c4c9ad69d304a69108e78a0a5cc7796e5cc1a00c9ee19d991cb56ec2f6df12",
+    "version": "0.1.12",
+    "codigo": 13,
+    "bytes": 70524778,
+    "sha256": "b83943d666997093833519c8e1dd800010ab5e1e3a3e338108c3f680b681755a",
     "firma": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
     "javascriptIncluido": true,
     "entornoVerificado": true,
@@ -35,20 +35,20 @@
       "schema": 1,
       "app": "enfermero",
       "platform": "android",
-      "version": "0.1.11",
-      "build": "12",
-      "generatedAtUtc": "2026-12-16T04:39:27.342Z",
-      "id": "enfermero-android-mxpn5gfj-7bbc8a"
+      "version": "0.1.12",
+      "build": "13",
+      "generatedAtUtc": "2026-12-19T12:26:29.344Z",
+      "id": "enfermero-android-mxue5mch-9a94ae"
     }
   },
   {
     "archivo": "apps-mobile/enfermeroya-paciente.apk",
     "nombreAndroid": "Pac.Enf.YA!",
     "paquete": "com.enfermeroya.paciente",
-    "version": "0.1.7",
-    "codigo": 8,
-    "bytes": 70501849,
-    "sha256": "af751d3ff3dbed8021afe9da9e4b86e9eb80b3faf75f9153e3873c5ad13ccd25",
+    "version": "0.1.8",
+    "codigo": 9,
+    "bytes": 70501857,
+    "sha256": "e4bf817dadba1fc526ac1baa33aa8186a045b368775a17a23b03421c99f25c4a",
     "firma": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
     "javascriptIncluido": true,
     "entornoVerificado": true,
@@ -56,10 +56,10 @@
       "schema": 1,
       "app": "paciente",
       "platform": "android",
-      "version": "0.1.7",
-      "build": "8",
-      "generatedAtUtc": "2026-12-16T04:40:42.405Z",
-      "id": "paciente-android-mxpn72cm-8503e6"
+      "version": "0.1.8",
+      "build": "9",
+      "generatedAtUtc": "2026-12-19T12:27:46.814Z",
+      "id": "paciente-android-mxue7a4f-29477c"
     }
   }
 ]
